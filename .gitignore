@@ -1,0 +1,26 @@
+# Swift
+.build/
+.swiftpm/
+*.xcodeproj/
+.DS_Store
+*.swiftpm
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+/tmp/vd-wifi-watcher-native.log
+*.log
+
+# macOS
+.AppleDouble
+.LSOverride
+*.dSYM/
+*.su
+*.su.dSYM
+
+# App bundle
+*.app
+build/
+dist/
