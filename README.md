@@ -166,7 +166,7 @@ Open the preferences window and click "View Logs..." to see the most recent entr
 
 ## Comparison with CLI Version
 
-This is the **menu bar app** version. If you prefer a transparent bash script instead, see [vd-wifi-watcher](https://github.com/YOUR_ORG/vd-wifi-watcher) (the CLI version).
+This is the **menu bar app** version. If you prefer a transparent bash script instead, see [vd-wifi-watcher](https://github.com/curare/vd-wifi-watcher) (the CLI version).
 
 | Aspect | Menu Bar App (This) | CLI Script |
 |--------|---------------------|-----------|
@@ -204,4 +204,4 @@ For issues or feature requests, open an issue on GitHub.
 
 ---
 
-**Alternative:** If you prefer a command-line tool, check out the [CLI version](https://github.com/YOUR_ORG/vd-wifi-watcher).
+**Alternative:** If you prefer a command-line tool, check out the [CLI version](https://github.com/curare/vd-wifi-watcher).
